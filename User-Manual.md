@@ -38,6 +38,15 @@ To edit Canvas metadata, click on the "Canvas" panel header in the metadata side
 
 ![Canvas metadata](https://cloud.githubusercontent.com/assets/725398/17221185/01a006fa-54f3-11e6-990a-109dcba00b81.png)
 
+## Editing Sequence and Canvases
+Right-click on any canvas in the thumbnail strip. This will pop up a context menu that let's you:
+* Add an empty canvas to the left of the current canvas
+* Add an empty canvas to the right of the current canvas
+* Duplicate the current canvas
+* Delete the current canvas
+
+![Context Menu on Canvases](https://cloud.githubusercontent.com/assets/725398/17222745/1a64b882-54fa-11e6-8052-daacc492608d.png)
+
 # Creating a new manifest
 Click on the "New" button. You will be prompted if you would like to proceed (or cancel to download your modified manifest first). After confirming, you will be presented with an empty "skeleton" manifest with 0 canvases and placeholder metadata:
 
