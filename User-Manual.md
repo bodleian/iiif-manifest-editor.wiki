@@ -40,9 +40,11 @@ The "Manifest Metadata" panel has two tabs:
 
 ![Manifest Metadata Panel - Predefined Fields](https://cloud.githubusercontent.com/assets/725398/19859761/b7035384-9f86-11e6-863d-1f6de4c55788.png)
 
-Predefined fields are top-level manifest metadata properties such as label, description, attribution etc. To remove a property, click on the "x" button to the right of each property box. To add a property, click on the "Add metadata field" button. This will open a drop-down menu that lets you choose from a number of predefined fields. Only fields that are not yet added to the current manifest will be available for selection.
+**Predefined fields** are top-level manifest metadata properties such as label, description, attribution etc. To remove a property, click on the "x" button to the right of each property box. To add a property, click on the "Add metadata field" button. This will open a drop-down menu that lets you choose from a number of predefined fields. Only fields that are not yet added to the current manifest will be available for selection.
 
+**Custom fields** are value/label pairs that will be stored in the "metadata" section of the manifest. Click the "Add metadata field button" to add a custom field. This will add a new box with "Label" for the label of the new property and "Value" for the value:
 
+![Manifest Metadata - Custom fields](https://cloud.githubusercontent.com/assets/725398/19859760/b6e6bcce-9f86-11e6-8a51-2414f32e5091.png)
 
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
 
