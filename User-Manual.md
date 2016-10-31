@@ -73,6 +73,13 @@ Empty canvases will show a "Add Image to Canvas" button underneath the thumbnail
 
 Click on the "Help" link on the top right of the modal window to learn more about each of the 3 options.
 
+### Bulk Actions Panel
+
+In the Bulk Actions panel you can rename all canvases of the current sequence at the click of a button. Canvases can be renamed by pagination or by foliation. A drop-down menu for each button lets you select a canvas from which to start the bulk renaming process (default is the first canvas of the sequence). When renaming by foliation, you can choose whether to start with a recto or a verso page:
+
+![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/19859754/b672763e-9f86-11e6-8454-4128801385ff.png)
+
+
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
 
 ![Canvas metadata](https://cloud.githubusercontent.com/assets/725398/17221185/01a006fa-54f3-11e6-990a-109dcba00b81.png)
