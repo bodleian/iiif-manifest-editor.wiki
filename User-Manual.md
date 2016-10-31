@@ -114,8 +114,15 @@ Click the "i" icon on the top left of each source manifest to view the source ma
 
 ![Source Manifest Metadata](https://cloud.githubusercontent.com/assets/725398/19859767/b77a4a70-9f86-11e6-87b1-46b7238f197d.png)
 
+### Save / Download Manifest
+
+Use the "Save Manifest" button on the top left of the metadata sidebar to download the created / edited manifest. A dialog will let you choose a name for your manifest and you can validate it before downloading it:
+
+![Save and Validate Manifest](https://cloud.githubusercontent.com/assets/725398/19859762/b726b23e-9f86-11e6-81c3-7f7232b00f5b.png)
+
 
 ## Creating a new manifest
-Click on the "New" button. You will be prompted if you would like to proceed (or cancel to download your modified manifest first). After confirming, you will be presented with an empty "skeleton" manifest with 0 canvases and placeholder metadata:
+To create a new manifest from scratch instead of editing an exiting one, select the "New Manifest" option from the "Manifest Actions" drop-down menu on the top right of the metadata sidebar.
+You will be prompted if you would like to proceed or cancel and download your modified manifest first. After confirming, you will be presented with an empty "skeleton" manifest without any canvases plus some placeholder metadata.
 
 Edit the metadata for the new manifest in the metadata sidebar by clicking on the placeholder text or adding a new metadata field. Add a new canvas by clicking on the "Add Canvas" button in the thumbnail strip. This will add an empty canvas that can then be updated with a label or image annotation in the Canvas Metadata of the sidebar.
