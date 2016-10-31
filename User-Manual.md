@@ -61,6 +61,17 @@ The Sequence Metadata panel let's you edit the label for the current sequence an
 
 ![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859758/b6d23ca4-9f86-11e6-9e7c-72d0f7027348.png)
 
+### The Canvas Metadata Panel
+
+The Canvas Metadata panel shows the metadata for the selected canvas. You can edit the canvas label, the width and the height of the canvas and the image URI for the image that is annotated to the selected canvas:
+
+![Canvas Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859759/b6dbd19c-9f86-11e6-830b-6558daa835ac.png)
+
+Empty canvases will show a "Add Image to Canvas" button underneath the thumbnail of the canvas, if the canvas already has an image annotated to edit the button will say "Replace Image on Canvas". Clicking this button will open a modal window that let's you add or replace an image using either an image URI, an info.json URI or an existing image annotations:
+
+![Add or Replace Image on Canvas](https://cloud.githubusercontent.com/assets/725398/19859751/b5b77636-9f86-11e6-9a0f-cb6fd2906fb7.png)
+
+Click on the "Help" link on the top right of the modal window to learn more about each of the 3 options.
 
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
 
