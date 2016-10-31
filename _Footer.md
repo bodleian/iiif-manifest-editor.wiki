@@ -1,0 +1,1 @@
+[IIIF Manifest Editor Repository](https://github.com/bodleian/iiif-manifest-editor) | [Report an issue](https://github.com/bodleian/iiif-manifest-editor/issues) | [IIIF Website](http://iiif.io/)
