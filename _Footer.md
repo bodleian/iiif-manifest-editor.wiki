@@ -1,1 +1,1 @@
-[IIIF Manifest Editor Repository](https://github.com/bodleian/iiif-manifest-editor) | [Report an issue](https://github.com/bodleian/iiif-manifest-editor/issues) | [IIIF Website](http://iiif.io/)
+[IIIF Manifest Editor Repository](https://github.com/bodleian/iiif-manifest-editor) | [Report an issue](https://github.com/bodleian/iiif-manifest-editor/issues) | [IIIF Website](http://iiif.io/) | [Digital Bodleian Library](http://digital.bodleian.ox.ac.uk/)
