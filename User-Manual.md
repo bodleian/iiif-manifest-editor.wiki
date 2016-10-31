@@ -98,26 +98,24 @@ At the right end of the sequence there is an "Add Canvas" button which let's you
 
 Drag and drop a canvas within the thumbnail strip to change its location within the sequence.
 
+## Import Canvases from Other Manifests
+
+To go to the "Import Canvases" view you can use the context menu on each canvas or the "Manifest Actions" drop-down menu on the top right of the metadata sidebar. Instead of the main viewer you will see a button to open a sequence from a remote manifest:
+
+![Import Canvases View](https://cloud.githubusercontent.com/assets/725398/19859766/b766fdda-9f86-11e6-891f-89c76a9763c8.png)
+
+Enter a URI for the remote manifest you would like to load. You can open as many remote manifests next to each other as you like. The view is horizontally scrollable. Click the "x" button on the top right of each sequence to remove a sequence.
+
+![Import Canvases - Multiple Sequences](https://cloud.githubusercontent.com/assets/725398/19859768/b789b672-9f86-11e6-9849-e8a6af1da71e.png) 
+
+The displayed sequences on the top will act as "source" manifests. The sequence in the thumbnail strip on the bottom is the "target" manifest (the one you are editing). To add a canvas from a source manifest to the target manifest simply drag & drop the canvas from the source to the target (i.e. from one of the vertically displayed sequences on the top to the horizontally displayed sequence on the bottom). Shift + click to select multiple (adjacent) canvases from a source manifest and drag them to the target to add multiple canvases at once.
+
+Click the "i" icon on the top left of each source manifest to view the source manifest metadata:
+
+![Source Manifest Metadata](https://cloud.githubusercontent.com/assets/725398/19859767/b77a4a70-9f86-11e6-87b1-46b7238f197d.png)
 
 
-To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
-
-![Canvas metadata](https://cloud.githubusercontent.com/assets/725398/17221185/01a006fa-54f3-11e6-990a-109dcba00b81.png)
-
-## Editing Sequence and Canvases
-Right-click on any canvas in the thumbnail strip. This will pop up a context menu that let's you:
-* Add an empty canvas to the left of the current canvas
-* Add an empty canvas to the right of the current canvas
-* Duplicate the current canvas
-* Delete the current canvas
-
-![Context Menu on Canvases](https://cloud.githubusercontent.com/assets/725398/17222745/1a64b882-54fa-11e6-8052-daacc492608d.png)
-
-# Creating a new manifest
+## Creating a new manifest
 Click on the "New" button. You will be prompted if you would like to proceed (or cancel to download your modified manifest first). After confirming, you will be presented with an empty "skeleton" manifest with 0 canvases and placeholder metadata:
 
-![New Manifest](https://cloud.githubusercontent.com/assets/725398/17221184/019c88fe-54f3-11e6-90f3-73cf2bb31643.png)
-
-Edit the metadata for the new manifest in the metadata sidebar by clicking on the placeholder text or adding a new metadata field. Add a new canvas by clicking on the "Add Canvas" button in the thumbnail strip. This will add an empty canvas that can then be updated with a label or image annotation in the canvas panel of the metadata sidebar:
-
-![Adding an empty canvas](https://cloud.githubusercontent.com/assets/725398/17221180/019a0c6e-54f3-11e6-8dfd-6a3c11cee761.png)
+Edit the metadata for the new manifest in the metadata sidebar by clicking on the placeholder text or adding a new metadata field. Add a new canvas by clicking on the "Add Canvas" button in the thumbnail strip. This will add an empty canvas that can then be updated with a label or image annotation in the Canvas Metadata of the sidebar.
