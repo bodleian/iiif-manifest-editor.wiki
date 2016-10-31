@@ -79,6 +79,26 @@ In the Bulk Actions panel you can rename all canvases of the current sequence at
 
 ![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/19859754/b672763e-9f86-11e6-8454-4128801385ff.png)
 
+### Working with the Thumbnail Strip
+
+The thumbnail strip at the bottom of the viewer shows the current sequence. Click on a thumbnail to select the canvas and display it in the viewer as well as its metadata in the Canvas Metadata panel. A canvas can be deleted by clicking the trash icon on the top left of each canvas. Use Shift + click to select multiple (adjacent) canvases and delete all at once:
+
+![Deleting Multiple Canvases](https://cloud.githubusercontent.com/assets/725398/19859765/b75da1ea-9f86-11e6-8b64-4f34e64123b2.png)
+
+Clicking the icon on the top right of each canvas reveals a context menu that let's you:
+
+* add an empty canvas to the left of the current canvas
+* add an empty canvas to the right of the current canvas
+* duplicate the current canvas
+* go to "Import Canvases" view (see below)
+
+![Canvas Options](https://cloud.githubusercontent.com/assets/725398/19859753/b64ca6fc-9f86-11e6-97bc-03957dc56d0d.png)
+
+At the right end of the sequence there is an "Add Canvas" button which let's you add a canvas to the end of the sequence. Use the Canvas Metadata panel to add an image to an empty canvas using the "Add Image to Canvas" button.
+
+Drag and drop a canvas within the thumbnail strip to change its location within the sequence.
+
+
 
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
 
