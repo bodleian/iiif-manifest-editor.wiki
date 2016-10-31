@@ -11,13 +11,12 @@ The start page of the application allows you to choose between creating a new ma
 
 ![Start Page](https://cloud.githubusercontent.com/assets/725398/17222214/66f4bae2-54f7-11e6-86bd-6172a6e03e28.png)
 
-## Open a remote manifest
-Insert the URL for the remote manifest to load and click on the "Load Manifest Button":
+## Open a remote or local manifest
+To load a remote manifest, insert the URL for the remote manifest to load and click on the "Open" button.
+
+Alternatively, click on the "Choose File" button in the "From Computer" form field, this will let you choose a local file from your computer. Select a IIIF manifest (JSON) file from your computer and click on the "Open" button:
 
 ![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/19858841/52b62fbc-9f83-11e6-9074-35799cb2a9f9.png)
-
-## Upload a local manifest
-Alternatively, click on the "Choose File" button in the "From Computer" form field, this will let you choose a local file from your computer. Select a IIIF manifest (JSON) file from your computer and click on the "Open Manifest" button.
 
 ## Modify an existing manifest
 Once the remote or local manifest is loaded you will see the "Edit Manifest" page:
