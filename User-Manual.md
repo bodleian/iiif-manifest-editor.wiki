@@ -16,22 +16,33 @@ To load a remote manifest, insert the URL for the remote manifest to load and cl
 
 Alternatively, click on the "Choose File" button in the "From Computer" form field, this will let you choose a local file from your computer. Select a IIIF manifest (JSON) file from your computer and click on the "Open" button:
 
-![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/19858841/52b62fbc-9f83-11e6-9074-35799cb2a9f9.png)
+![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/19859764/b7525862-9f86-11e6-90ec-3cb56a9d78e0.png)
+
+You can also drag & drop a manifest file onto the gray area to load it.
 
 ## Modify an existing manifest
 Once the remote or local manifest is loaded you will see the "Edit Manifest" page:
 
-![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/19858835/52454572-9f83-11e6-8c73-e433c5b544d4.png)
+![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/19859769/b7b3c020-9f86-11e6-810a-c39335be3675.png)
 
 The "Edit Manifest" page contains the following main sections:
 * Main viewer (top left): view, zoom and pan current canvas, navigate through sequence, toggle metadata sidebar
 * Thumbnail strip (bottom left): view canvases and navigate through sequence. Drag canvases to reorder sequence
-* Action buttons (top right): create new manifest, open another manifest, download and validate current manifest (save) and close current manifest
+* Action buttons (top right): create new manifest, open another manifest, download and validate current manifest (save) and close current manifest, import canvases from other manifests
 * Metadata sidebar: view and edit manifest metadata. Add, remove and edit metadata for the manifest level, the sequence level and the canvas level
 
-The following annotated image will explain the different sections of the "Edit Manifest" page:
+### The Manifest Metadata Panel
 
-![Annotated "Edit Manifest" page](https://cloud.githubusercontent.com/assets/725398/17222136/1b4750f0-54f7-11e6-84ca-98397d66715c.png)
+The "Manifest Metadata" panel has two tabs:
+
+* Predefined fields and 
+* Custom fields
+
+![Manifest Metadata Panel - Predefined Fields](https://cloud.githubusercontent.com/assets/725398/19859761/b7035384-9f86-11e6-863d-1f6de4c55788.png)
+
+Predefined fields are top-level manifest metadata properties such as label, description, attribution etc. To remove a property, click on the "x" button to the right of each property box. To add a property, click on the "Add metadata field" button. This will open a drop-down menu that lets you choose from a number of predefined fields. Only fields that are not yet added to the current manifest will be available for selection.
+
+
 
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
 
