@@ -22,7 +22,7 @@ Alternatively, click on the "Choose File" button in the "From Computer" form fie
 ## Modify an existing manifest
 Once the remote or local manifest is loaded you will see the "Edit Manifest" page:
 
-![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/17221182/019cb9fa-54f3-11e6-9d0e-0a38c8dc54aa.png)
+![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/19858835/52454572-9f83-11e6-8c73-e433c5b544d4.png)
 
 The "Edit Manifest" page contains the following main sections:
 * Main viewer (top left): view, zoom and pan current canvas, navigate through sequence, toggle metadata sidebar
