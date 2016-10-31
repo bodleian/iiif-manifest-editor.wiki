@@ -1,6 +1,6 @@
 # What is the IIIF Manifest Editor
 
-The aim of the IIIF Manifest Editor is to reduce the guess work and pure JSON editing when creating and/or manipulating manifests. It features a simple and easy-to-use interface with forms to edit the JSON value-pairs and drag-and-drop of images/canvas to facilitate the ordering and editing of the manifest without JSON knowledge. It will let you validate and download the created/modified IIIF manifest.
+The aim of the IIIF Manifest Editor is to reduce the guess work and pure JSON editing when creating and/or manipulating manifests. It features a simple and easy-to-use interface with forms to edit the JSON value-pairs and drag-and-drop of images/canvases to facilitate the ordering and editing of the manifest without JSON knowledge. It will let you validate and download the created/modified IIIF manifest.
 
 # Installation
 See installation instructions of the README file on Github:
@@ -14,7 +14,7 @@ The start page of the application allows you to choose between creating a new ma
 ## Open a remote manifest
 Insert the URL for the remote manifest to load and click on the "Load Manifest Button":
 
-![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/17222235/947598d8-54f7-11e6-8839-a8fbad033506.png)
+![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/19858841/52b62fbc-9f83-11e6-9074-35799cb2a9f9.png)
 
 ## Upload a local manifest
 Alternatively, click on the "Choose File" button in the "From Computer" form field, this will let you choose a local file from your computer. Select a IIIF manifest (JSON) file from your computer and click on the "Open Manifest" button.
