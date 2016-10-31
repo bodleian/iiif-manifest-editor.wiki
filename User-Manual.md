@@ -30,6 +30,7 @@ The "Edit Manifest" page contains the following main sections:
 * Thumbnail strip (bottom left): view canvases and navigate through sequence. Drag canvases to reorder sequence
 * Action buttons (top right): create new manifest, open another manifest, download and validate current manifest (save) and close current manifest, import canvases from other manifests
 * Metadata sidebar: view and edit manifest metadata. Add, remove and edit metadata for the manifest level, the sequence level and the canvas level
+* Bulk Actions: Bulk rename canvases in the current sequence
 
 ### The Manifest Metadata Panel
 
@@ -53,6 +54,12 @@ The edit the label, click on it, replace the default text of "Label" with the na
 Do the same for the value field: 
 
 ![Edit Custom Field Value](https://cloud.githubusercontent.com/assets/725398/19859757/b6c70ea6-9f86-11e6-9b9a-78d0ad7ad032.png)
+
+### The Sequence Metadata Panel
+
+The Sequence Metadata panel let's you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the canvases in the thumbnail strip will be displayed in reverse order. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
+
+![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859758/b6d23ca4-9f86-11e6-9e7c-72d0f7027348.png)
 
 
 To edit Canvas metadata, click on the "Canvas" panel header in the metadata sidebar to open it:
