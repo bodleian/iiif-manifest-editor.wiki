@@ -47,7 +47,7 @@ The "Manifest Metadata" panel has two tabs:
 
 ![Manifest Metadata - Custom fields](https://cloud.githubusercontent.com/assets/725398/19859760/b6e6bcce-9f86-11e6-8a51-2414f32e5091.png)
 
-The edit the label, click on it, replace the default text of "Label" with the name for the metadata field (e.g. "Date") and hit enter:
+To edit the label, click on it, replace the default text of "Label" with the name for the metadata field (e.g. "Date") and hit enter:
 
 ![Edit Custom Field Label](https://cloud.githubusercontent.com/assets/725398/19859756/b6998e2c-9f86-11e6-93b4-7626ff097c91.png)
 
