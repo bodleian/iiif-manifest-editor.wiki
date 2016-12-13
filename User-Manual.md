@@ -77,7 +77,7 @@ Click on the "Help" link on the top right of the modal window to learn more abou
 
 In the Bulk Actions panel you can rename all canvases of the current sequence at the click of a button. Canvases can be renamed by pagination or by foliation. A drop-down menu for each button lets you select a canvas from which to start the bulk renaming process (default is the first canvas of the sequence). When renaming by foliation, you can choose whether to start with a recto or a verso page:
 
-![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/21155776/be034cca-c173-11e6-87de-033dab859445.png)
+![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/21156035/a8c05122-c174-11e6-9a8b-35a7d759c0fc.png)
 
 ### Working with the Thumbnail Strip
 
