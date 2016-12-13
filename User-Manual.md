@@ -23,7 +23,7 @@ You can also drag & drop a manifest file onto the gray area to load it.
 ## Modify an existing manifest
 Once the remote or local manifest is loaded you will see the "Edit Manifest" page:
 
-![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/19859769/b7b3c020-9f86-11e6-810a-c39335be3675.png)
+![Edit Manifest Page](https://cloud.githubusercontent.com/assets/725398/21155319/03fef050-c172-11e6-9253-c19b69c4c837.png)
 
 The "Edit Manifest" page contains the following main sections:
 * Main viewer (top left): view, zoom and pan current canvas, navigate through sequence, toggle metadata sidebar
