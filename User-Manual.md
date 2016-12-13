@@ -57,7 +57,7 @@ Do the same for the value field:
 
 ### The Sequence Metadata Panel
 
-The Sequence Metadata panel let's you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the canvases in the thumbnail strip will be displayed in reverse order. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
+The Sequence Metadata panel let's you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the sequence in the thumbnail strip will scroll to the last canvas in the sequence. If _left-to-right_ has been selected, the sequence in the thumbnail strip will scroll to the first canvas in the sequence. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
 
 ![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859758/b6d23ca4-9f86-11e6-9e7c-72d0f7027348.png)
 
@@ -77,7 +77,7 @@ Click on the "Help" link on the top right of the modal window to learn more abou
 
 In the Bulk Actions panel you can rename all canvases of the current sequence at the click of a button. Canvases can be renamed by pagination or by foliation. A drop-down menu for each button lets you select a canvas from which to start the bulk renaming process (default is the first canvas of the sequence). When renaming by foliation, you can choose whether to start with a recto or a verso page:
 
-![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/19859754/b672763e-9f86-11e6-8454-4128801385ff.png)
+![Bulk Actions Panel](https://cloud.githubusercontent.com/assets/725398/21155776/be034cca-c173-11e6-87de-033dab859445.png)
 
 ### Working with the Thumbnail Strip
 
