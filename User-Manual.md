@@ -104,13 +104,13 @@ To go to the "Import Canvases" view you can use the context menu on each canvas 
 
 Enter a URI for the remote manifest you would like to load. You can open as many remote manifests next to each other as you like. The view is horizontally scrollable. Click the "x" button on the top right of each sequence to remove a sequence.
 
-![Import Canvases - Multiple Sequences](https://cloud.githubusercontent.com/assets/725398/19859768/b789b672-9f86-11e6-9849-e8a6af1da71e.png) 
+![Import Canvases - Multiple Sequences](https://cloud.githubusercontent.com/assets/725398/21190795/6109cb06-c223-11e6-9d6e-c68c16061d93.png) 
 
-The displayed sequences on the top will act as "source" manifests. The sequence in the thumbnail strip on the bottom is the "target" manifest (the one you are editing). To add a canvas from a source manifest to the target manifest simply drag & drop the canvas from the source to the target (i.e. from one of the vertically displayed sequences on the top to the horizontally displayed sequence on the bottom). Shift + click to select multiple (adjacent) canvases from a source manifest and drag them to the target to add multiple canvases at once.
+The displayed sequences on the top will act as "source" manifests. Each source manifest has its own viewer. Hover over the main image of a source manifest viewer to display its thumbnail strip with the sequence. The sequence in the thumbnail strip on the bottom is the "target" manifest (the one you are editing). To add a canvas from a source manifest to the target manifest simply drag & drop the canvas from the source to the target (i.e. from one of the thumbnail strips in the source manifests to the thumbnail strip on the bottom). Shift + click to select multiple (adjacent) canvases from a source manifest and drag them to the target to add multiple canvases at once.
 
 Click the "i" icon on the top left of each source manifest to view the source manifest metadata:
 
-![Source Manifest Metadata](https://cloud.githubusercontent.com/assets/725398/19859767/b77a4a70-9f86-11e6-87b1-46b7238f197d.png)
+![Source Manifest Metadata](https://cloud.githubusercontent.com/assets/725398/21190967/fdc74400-c223-11e6-9ec4-d5e1eee71eb2.png)
 
 ### Save / Download Manifest
 
