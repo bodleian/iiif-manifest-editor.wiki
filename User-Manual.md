@@ -124,3 +124,5 @@ To create a new manifest from scratch instead of editing an existing one, select
 You will be prompted if you would like to proceed or cancel and download your modified manifest first. After confirming, you will be presented with an empty "skeleton" manifest without any canvases plus some placeholder metadata.
 
 Edit the metadata for the new manifest in the metadata sidebar by clicking on the placeholder text or adding a new metadata field. Add a new canvas by clicking on the "Add Canvas" button in the thumbnail strip. This will add an empty canvas that can then be updated with a label or image annotation in the Canvas Metadata of the sidebar.
+
+![New Manifest](https://cloud.githubusercontent.com/assets/725398/21191431/5ba4a490-c225-11e6-806b-6fa7f4a1098e.png)
