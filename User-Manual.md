@@ -98,7 +98,7 @@ Drag and drop a canvas within the thumbnail strip to change its location within 
 
 ## Import Canvases from Other Manifests
 
-To go to the "Import Canvases" view you can use the context menu on each canvas or the "Manifest Actions" drop-down menu on the top right of the metadata sidebar. Instead of the main viewer you will see a button to open a sequence from a remote manifest:
+To go to the "Import Canvases" view you can use the context menu on each canvas or the "Manifest Actions" drop-down menu on the top right of the metadata sidebar. Click the "Open Sequence" button on the top left of the metadata sidebar to open a remote manifest:
 
 ![Import Canvases View](https://cloud.githubusercontent.com/assets/725398/21190617/b55862ae-c222-11e6-9def-e3f56341d233.png)
 
