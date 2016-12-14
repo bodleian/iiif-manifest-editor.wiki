@@ -45,15 +45,9 @@ The "Manifest Metadata" panel has two tabs:
 
 **Custom fields** are value/label pairs that will be stored in the "metadata" section of the manifest. Click the "Add metadata field button" to add a custom field. This will add a new box with "Label" for the label of the new property and "Value" for the value:
 
-![Manifest Metadata - Custom fields](https://cloud.githubusercontent.com/assets/725398/19859760/b6e6bcce-9f86-11e6-8a51-2414f32e5091.png)
+![Manifest Metadata - Custom fields](https://cloud.githubusercontent.com/assets/725398/21190126/23820714-c221-11e6-9beb-d2ca117da49c.png)
 
-To edit the label, click on it, replace the default text of "Label" with the name for the metadata field (e.g. "Date") and hit enter:
-
-![Edit Custom Field Label](https://cloud.githubusercontent.com/assets/725398/19859756/b6998e2c-9f86-11e6-93b4-7626ff097c91.png)
-
-Do the same for the value field: 
-
-![Edit Custom Field Value](https://cloud.githubusercontent.com/assets/725398/19859757/b6c70ea6-9f86-11e6-9b9a-78d0ad7ad032.png)
+To edit the label or the value, click on it, replace the default text of "Label" or "Value" with the name for the metadata field (e.g. "Date") and hit enter.
 
 ### The Sequence Metadata Panel
 
