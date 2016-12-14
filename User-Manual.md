@@ -53,13 +53,13 @@ To edit the label or the value, click on it, replace the default text of "Label"
 
 The Sequence Metadata panel let's you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the sequence in the thumbnail strip will scroll to the last canvas in the sequence. If _left-to-right_ has been selected, the sequence in the thumbnail strip will scroll to the first canvas in the sequence. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
 
-![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859758/b6d23ca4-9f86-11e6-9e7c-72d0f7027348.png)
+![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/21190305/9e88d9e2-c221-11e6-84b7-d39e5a3ab031.png)
 
 ### The Canvas Metadata Panel
 
 The Canvas Metadata panel shows the metadata for the selected canvas. You can edit the canvas label, the width and the height of the canvas and the image URI for the image that is annotated to the selected canvas:
 
-![Canvas Metadata Panel](https://cloud.githubusercontent.com/assets/725398/19859759/b6dbd19c-9f86-11e6-830b-6558daa835ac.png)
+![Canvas Metadata Panel](https://cloud.githubusercontent.com/assets/725398/21190407/ee57235c-c221-11e6-8009-e01f2a28ee77.png)
 
 Empty canvases will show a "Add Image to Canvas" button underneath the thumbnail of the canvas, if the canvas already has an image annotation the button will say "Replace Image on Canvas". Clicking this button will open a modal window that let's you add or replace an image using either an image URI, an info.json URI or an existing image annotation:
 
