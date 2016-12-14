@@ -81,7 +81,7 @@ In the Bulk Actions panel you can perform actions that affect all canvases in th
 
 The thumbnail strip at the bottom of the viewer shows the current sequence. Click on a thumbnail to select the canvas and display it in the viewer as well as its metadata in the Canvas Metadata panel. A canvas can be deleted by clicking the trash icon on the top left of each canvas. Use Shift + click to select multiple (adjacent) canvases and delete all at once:
 
-![Deleting Multiple Canvases](https://cloud.githubusercontent.com/assets/725398/19859765/b75da1ea-9f86-11e6-8b64-4f34e64123b2.png)
+![Deleting Multiple Canvases](https://cloud.githubusercontent.com/assets/725398/21190515/5776d620-c222-11e6-9269-7e2df4a8f373.png)
 
 Clicking the icon on the top right of each canvas reveals a context menu that let's you:
 
