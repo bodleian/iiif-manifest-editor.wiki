@@ -51,7 +51,7 @@ To edit the label or the value, click on it, replace the default text of "Label"
 
 ### The Sequence Metadata Panel
 
-The Sequence Metadata panel let's you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the sequence in the thumbnail strip will scroll to the last canvas in the sequence. If _left-to-right_ has been selected, the sequence in the thumbnail strip will scroll to the first canvas in the sequence. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
+The Sequence Metadata panel lets you edit the label for the current sequence and set the viewing direction for the manifest. Use the drop-down menu to toggle between left-to-right and right-to-left. The selected viewing direction will be added to the manifest level _viewingDirection_ property. You can also edit this in the Manifest Metadata panel directly. If _right-to-left_ has been selected, the sequence in the thumbnail strip will scroll to the last canvas in the sequence. If _left-to-right_ has been selected, the sequence in the thumbnail strip will scroll to the first canvas in the sequence. This setting only affects the *display* of the canvases in the thumbnail strip and does not actually reverse the *order* of the canvases in the manifest itself.
 
 ![Sequence Metadata Panel](https://cloud.githubusercontent.com/assets/725398/21190305/9e88d9e2-c221-11e6-84b7-d39e5a3ab031.png)
 
@@ -61,7 +61,7 @@ The Canvas Metadata panel shows the metadata for the selected canvas. You can ed
 
 ![Canvas Metadata Panel](https://cloud.githubusercontent.com/assets/725398/21190407/ee57235c-c221-11e6-8009-e01f2a28ee77.png)
 
-Empty canvases will show a "Add Image to Canvas" button underneath the thumbnail of the canvas, if the canvas already has an image annotation the button will say "Replace Image on Canvas". Clicking this button will open a modal window that let's you add or replace an image using either an image URI, an info.json URI or an existing image annotation:
+Empty canvases will show a "Add Image to Canvas" button underneath the thumbnail of the canvas, if the canvas already has an image annotation the button will say "Replace Image on Canvas". Clicking this button will open a modal window that lets you add or replace an image using either an image URI, an info.json URI or an existing image annotation:
 
 ![Add or Replace Image on Canvas](https://cloud.githubusercontent.com/assets/725398/19859751/b5b77636-9f86-11e6-9a0f-cb6fd2906fb7.png)
 
@@ -83,7 +83,7 @@ The thumbnail strip at the bottom of the viewer shows the current sequence. Clic
 
 ![Deleting Multiple Canvases](https://cloud.githubusercontent.com/assets/725398/21190515/5776d620-c222-11e6-9269-7e2df4a8f373.png)
 
-Clicking the icon on the top right of each canvas reveals a context menu that let's you:
+Clicking the icon on the top right of each canvas reveals a context menu that lets you:
 
 * add an empty canvas to the left of the current canvas
 * add an empty canvas to the right of the current canvas
@@ -92,7 +92,7 @@ Clicking the icon on the top right of each canvas reveals a context menu that le
 
 ![Canvas Options](https://cloud.githubusercontent.com/assets/725398/19859753/b64ca6fc-9f86-11e6-97bc-03957dc56d0d.png)
 
-At the right end of the sequence there is an "Add Canvas" button which let's you add a canvas to the end of the sequence. Use the Canvas Metadata panel to add an image to an empty canvas using the "Add Image to Canvas" button.
+At the right end of the sequence there is an "Add Canvas" button which lets you add a canvas to the end of the sequence. Use the Canvas Metadata panel to add an image to an empty canvas using the "Add Image to Canvas" button.
 
 Drag and drop a canvas within the thumbnail strip to change its location within the sequence.
 
