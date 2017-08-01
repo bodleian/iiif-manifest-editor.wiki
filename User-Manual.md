@@ -9,14 +9,14 @@ https://github.com/bodleian/iiif-manifest-editor/
 # Open and modify an existing IIIF manifest
 The start page of the application allows you to choose between creating a new manifest from scratch or open an existing manifest. Click on the "Open Manifest" button:
 
-![Start Page](https://cloud.githubusercontent.com/assets/725398/17222214/66f4bae2-54f7-11e6-86bd-6172a6e03e28.png)
+![Start Page](https://user-images.githubusercontent.com/725398/28833494-c9c3e872-76df-11e7-8499-4840a6efd5d6.png)
 
 ## Open a remote or local manifest
 To load a remote manifest, insert the URL for the remote manifest to load and click on the "Open" button.
 
 Alternatively, click on the "Choose File" button in the "From Computer" form field, this will let you choose a local file from your computer. Select a IIIF manifest (JSON) file from your computer and click on the "Open" button:
 
-![Open remote manifest or upload local manifest](https://cloud.githubusercontent.com/assets/725398/19859764/b7525862-9f86-11e6-90ec-3cb56a9d78e0.png)
+![Open remote manifest or upload local manifest](https://user-images.githubusercontent.com/725398/28833499-cec727e4-76df-11e7-966f-0ebad81d2e70.png)
 
 You can also drag & drop a manifest file onto the gray area to load it.
 
