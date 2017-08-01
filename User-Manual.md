@@ -20,6 +20,16 @@ Alternatively, click on the "Choose File" button in the "From Computer" form fie
 
 You can also drag & drop a manifest file onto the gray area to load it.
 
+## Discover manifests
+Click on the "Discover Manifests" button to see a list of content providers:
+
+![Content Providers](https://user-images.githubusercontent.com/725398/28833513-d46f520c-76df-11e7-96ea-86da62467342.png)
+
+Then click on a content provider to get a list of manifests. Some content providers group their manifests into sub-collections in which case you can browse the sub-collections, click on a sub-collection and then browse the manifests in that sub-collection. Type a search query into the "Filter manifests" input field to filter the list of manifests:
+
+![Filter manifests](https://user-images.githubusercontent.com/725398/28833521-d9d9cfba-76df-11e7-9112-fa771dad8213.png)
+
+
 ## Modify an existing manifest
 Once the remote or local manifest is loaded you will see the "Edit Manifest" page:
 
